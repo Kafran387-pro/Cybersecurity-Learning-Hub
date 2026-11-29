@@ -1,0 +1,24 @@
+/* Website Design */
+
+body {
+    background-color: rgb(26, 185, 237);
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    color: darkcyan;
+}
+
+nav {
+    background-color: darkblue;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
