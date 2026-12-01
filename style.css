@@ -397,9 +397,16 @@ button:focus-visible {
     color: var(--muted);
 }
 
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
 .email-link {
     display: inline-block;
-    margin-bottom: 22px;
     padding: 12px 24px;
     border: 1px solid rgba(34, 211, 238, 0.45);
     border-radius: 999px;
@@ -414,6 +421,56 @@ button:focus-visible {
 .email-link:hover {
     translate: 0 -2px;
     background: rgba(34, 211, 238, 0.2);
+}
+
+.linkedin-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: 1px solid rgba(88, 166, 255, 0.45);
+    border-radius: 999px;
+    background: rgba(10, 102, 194, 0.18);
+    color: #79b8ff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: translate 0.15s, background-color 0.2s;
+}
+
+.linkedin-link:hover {
+    translate: 0 -2px;
+    background: rgba(10, 102, 194, 0.3);
+}
+
+.linkedin-link svg {
+    width: 20px;
+    height: 20px;
+}
+
+.github-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: 1px solid rgba(203, 213, 225, 0.4);
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.12);
+    color: #d0d7de;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: translate 0.15s, background-color 0.2s;
+}
+
+.github-link:hover {
+    translate: 0 -2px;
+    background: rgba(148, 163, 184, 0.24);
+}
+
+.github-link svg {
+    width: 20px;
+    height: 20px;
 }
 
 .thanks {
@@ -433,6 +490,12 @@ button:focus-visible {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 12px;
+}
+
+.footer-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .site-footer a {
@@ -562,14 +625,18 @@ button:focus-visible {
     .card,
     .btn,
     .skill,
-    .email-link {
+    .email-link,
+    .linkedin-link,
+    .github-link {
         transition: none;
     }
 
     .card:hover,
     .btn:hover,
     .skill:hover,
-    .email-link:hover {
+    .email-link:hover,
+    .linkedin-link:hover,
+    .github-link:hover {
         translate: none;
     }
 }
