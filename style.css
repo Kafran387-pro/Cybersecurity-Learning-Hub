@@ -299,10 +299,29 @@ select:focus-visible {
     content: "";
     position: absolute;
     inset: 0;
+    z-index: 1;
     background:
         radial-gradient(600px 320px at 50% 0%, rgba(34, 211, 238, 0.22), transparent 70%),
         radial-gradient(500px 300px at 88% 62%, rgba(129, 140, 248, 0.14), transparent 70%);
     pointer-events: none;
+}
+
+.hero-photo {
+    position: absolute;
+    inset: -12% -6%;
+    z-index: 0;
+    background: url("assets/profile.jpg") center 28% / cover no-repeat;
+    filter: blur(30px) saturate(1.2);
+    opacity: 0.24;
+    transform: scale(1.08);
+    pointer-events: none;
+    -webkit-mask-image: radial-gradient(72% 82% at 62% 34%, #000 0%, rgba(0, 0, 0, 0.6) 55%, transparent 100%);
+    mask-image: radial-gradient(72% 82% at 62% 34%, #000 0%, rgba(0, 0, 0, 0.6) 55%, transparent 100%);
+}
+
+[data-theme="light"] .hero-photo {
+    opacity: 0.13;
+    filter: blur(34px) saturate(1.05);
 }
 
 [data-theme="light"] .hero::before {
@@ -311,6 +330,7 @@ select:focus-visible {
 
 .hero-grid {
     position: relative;
+    z-index: 2;
     display: grid;
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
     gap: 48px;
