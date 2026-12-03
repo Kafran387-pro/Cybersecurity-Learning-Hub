@@ -30,7 +30,6 @@ Cybersecurity-Learning-Hub/
 ├── style.css    # Design system, responsive layout, print styles
 ├── script.js    # Navigation, theme, scroll effects, print
 ├── tools.js     # Interactive security tools and learning features
-├── assets/      # Images (profile photo used in the hero background)
 └── README.md    # Project documentation
 ```
 
