@@ -10,7 +10,7 @@ https://kafran387-pro.github.io/Cybersecurity-Learning-Hub/
 
 - **Responsive design** for mobile, tablet, and desktop
 - **Dark and light themes** with the choice saved in the browser
-- **Resume section** with a print / save-as-PDF layout
+- **Resume section** with a print / save-as-PDF layout, current Careem role, and Cisco certifications
 - **Password tools** — strength analysis and a secure random generator
 - **Encoder / decoder** — Base64, hex, URL, ROT13, and Caesar cipher
 - **Hash generator** — SHA-1, SHA-256, SHA-384, and SHA-512

@@ -871,6 +871,22 @@ select:focus-visible {
     font-size: 0.93rem;
 }
 
+.resume-stack {
+    display: grid;
+    gap: 12px;
+}
+
+.cert-meta {
+    margin-top: 4px !important;
+    color: var(--accent-light) !important;
+    font-weight: 600;
+}
+
+.resume-location {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
 .project-links {
     display: flex;
     flex-wrap: wrap;
